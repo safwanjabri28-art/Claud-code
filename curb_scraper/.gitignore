@@ -1,0 +1,7 @@
+# Raw/intermediate listing data — NEVER commit (contains listing text + URLs).
+# The spec is explicit: extract price STATISTICS, do not republish listings.
+raw_listings.jsonl
+clean_listings.jsonl
+review_queue.jsonl
+__pycache__/
+*.pyc
